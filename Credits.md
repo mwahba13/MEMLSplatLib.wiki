@@ -1,0 +1,1 @@
+This project was created in the Mobile and Environmental Media Lab at the University of Southern California by Søren Anderson, Nathan Fairchild, and Michael Wahba under the supervision of Scott Fisher and Mark Bolas.

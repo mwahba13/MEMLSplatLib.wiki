@@ -1,1 +1,1 @@
-Welcome to the MEMLSplatLib wiki!
+MEMLSplatLib is a Javascript library with helper classes to develop immersive experiences using three.js' [Luma WebGL Library](https://lumalabs.ai/luma-web-library). Developed in the Mobile and Environmental Media Lab in 2024. This is the set of tools used to develop [The Virtual Garden](https://avirtual-garden.netlify.app/), an immersive experience using neural graphics.

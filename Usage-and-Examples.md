@@ -53,6 +53,26 @@ splatQueue.AddSplatToQueue(deer_splat);
 splatQueue.AddSplatToQueue(vest_splat);
 ```
 
+***
+
+** Render Loop
+
+Now it is time to start the Splat Queue and start our render loop. I opted to use the animation loop 
+
+```
+//-----RENDER LOOP--------
+splatQueue.StartSplatQueue();
+animate();
+
+function animate()
+{
+    renderer.setAnimationLoop(function () {
+        renderer.render(scene, camera);
+        splatQueue.Tick();
+    })
+}
+```
+
 # 2. Orbit Camera
 
 # 3. WebXR

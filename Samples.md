@@ -23,7 +23,7 @@ camera.position.z = 5;
 
 ***
 
-**Initalize Splat Object**
+**Initalize Splat Objects**
 
 An object of the Splat class is an abstraction of a Gaussian Splat which can be added to your scene. It is mostly a wrapper around the [LumaSplatsThree](https://lumalabs.ai/luma-web-library) class with some extended functionality allowing sequencing and scripted actions to occur at given time points. The URL given as an argument in the Splat constructor is the URL of any splat from [Luma.Ai's website](https://lumalabs.ai/featured). You can also create your own splats on their platform and use them with this library.
 
